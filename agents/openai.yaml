@@ -1,0 +1,4 @@
+interface:
+  display_name: "一手 AI 资讯雷达"
+  short_description: "监控官方实验室、论文、模型与开源项目的一手 AI 更新"
+  default_prompt: "使用 $track-first-party-ai-news 收集并核验最近的一手 AI 资讯。"
